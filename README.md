@@ -141,7 +141,7 @@ CloudSaver Setup 2.0.0.exe   (103 MB)
 ### 📥 Clone & install
 
 ```bash
-git clone https://github.com/vikrant-project/cloudsaver-telegram-storage.git
+git clone https://github.com/dreamagent-xyz/cloudsaver-telegram-storage.git
 cd cloudsaver-telegram-storage
 yarn install --network-timeout 600000
 ```
